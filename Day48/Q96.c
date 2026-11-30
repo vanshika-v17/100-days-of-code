@@ -13,11 +13,9 @@ I evol gnidoc
 int main()
 {
     char str[100];
-    int i, j, start;
+    int i = 0, j, start;
 
     fgets(str, 100, stdin);
-
-    i = 0;
 
     while(str[i] != '\0')
     {

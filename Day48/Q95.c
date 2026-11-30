@@ -20,21 +20,21 @@ Not rotation
 
 int main()
 {
-    char str1[100], str2[100], temp[200];
+    char a[100], b[100], temp[200];
 
-    scanf("%s", str1);
-    scanf("%s", str2);
+    scanf("%s", a);
+    scanf("%s", b);
 
-    if(strlen(str1) != strlen(str2))
+    if(strlen(a) != strlen(b))
     {
         printf("Not rotation");
         return 0;
     }
 
-    strcpy(temp, str1);
-    strcat(temp, str1);
+    strcpy(temp, a);
+    strcat(temp, a);
 
-    if(strstr(temp, str2) != NULL)
+    if(strstr(temp, b))
         printf("Rotation");
     else
         printf("Not rotation");
