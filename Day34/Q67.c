@@ -10,3 +10,33 @@ Output 1:
 10 20 15 30 40
 
 */
+#include <stdio.h>
+
+int main()
+{
+    int n, a[100], pos, x, i;
+
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+
+    scanf("%d %d", &pos, &x);
+
+    for(i = n; i > pos; i--)
+    {
+        a[i] = a[i - 1];
+    }
+
+    a[pos] = x;
+    n++;
+
+    for(i = 0; i < n; i++)
+    {
+        printf("%d ", a[i]);
+    }
+
+    return 0;
+}
